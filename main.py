@@ -12,7 +12,7 @@ classifier = pipeline("sentiment-analysis")
 
 @app.get("/")
 def home():
-    return {"message": "FastAPI app is runninggggg"}
+    return {"message": "FastAPI app is runninggggg."}
 
 
 @app.post("/predict")
